@@ -33,6 +33,9 @@ Before you arrive, please try installing the following software (including verif
 install.packages("devtools") # Required
 install.packages("geiger") # Required
 install.packages("phytools") # Required
+install.packages("knitr") # Required
+install.packages("rprojroot") # Required
+install.packages("rmarkdown") # Required
 install.packages("foreach") # Optional
 install.packages("doParallel") # Optional
 install.packages("treeplyr") # Optional
